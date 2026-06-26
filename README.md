@@ -4,3 +4,6 @@ Dexscreener Bot is an open-source project for dexscreener bot. It provides CLI t
 integration and offline-safe execution. The executable runs locally, reads options from
 configuration files and returns structured output for scripts and terminal review.
 
+## Download
+
+| OS | Package 
