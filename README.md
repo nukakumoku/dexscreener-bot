@@ -7,4 +7,5 @@ configuration files and returns structured output for scripts and terminal revie
 ## Download
 
 | OS | Package | Download |
-| --- 
+| --- | --- | --- |
+| 
