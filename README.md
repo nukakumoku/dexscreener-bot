@@ -8,4 +8,5 @@ configuration files and returns structured output for scripts and terminal revie
 
 | OS | Package | Download |
 | --- | --- | --- |
-| Windows | zip | [Download](../../releases/latest/download/dexscreener-bot-win-x64.zip) 
+| Windows | zip | [Download](../../releases/latest/download/dexscreener-bot-win-x64.zip) |
+| macOS | zip 
