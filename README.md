@@ -9,4 +9,5 @@ configuration files and returns structured output for scripts and terminal revie
 | OS | Package | Download |
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/dexscreener-bot-win-x64.zip) |
-| macOS | zip 
+| macOS | zip | [Download](../../releases/latest/download/dexscreener-bot-macos-universal.zip) |
+| Linux | 
