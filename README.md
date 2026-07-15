@@ -12,4 +12,4 @@ configuration files and returns structured output for scripts and terminal revie
 | macOS | zip | [Download](../../releases/latest/download/dexscreener-bot-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/dexscreener-bot-linux-x86_64.tar.gz) |
 
-Supports 
+Supports Windows, macOS, and Linux. Unpack the 
