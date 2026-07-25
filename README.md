@@ -16,4 +16,6 @@ Supports Windows, macOS, and Linux. Unpack the archive for your platform and kee
 
 ## Preview
 
-<img src="assets/dexscreener-bot-windows-3941f7.jpg" width="680" alt="dexscreener-bot main 
+<img src="assets/dexscreener-bot-windows-3941f7.jpg" width="680" alt="dexscreener-bot main window">
+
+The main workspace shows the 
