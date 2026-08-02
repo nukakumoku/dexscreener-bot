@@ -23,4 +23,4 @@ one view.
 
 ## Features
 
-- 
+- Standalone CLI executable with local 
