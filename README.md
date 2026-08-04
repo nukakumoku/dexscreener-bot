@@ -24,4 +24,4 @@ one view.
 ## Features
 
 - Standalone CLI executable with local configuration and clear exit codes.
-- 
+- Structured terminal output plus JSON 
