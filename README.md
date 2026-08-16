@@ -25,4 +25,4 @@ one view.
 
 - Standalone CLI executable with local configuration and clear exit codes.
 - Structured terminal output plus JSON report files for scripted workflows.
-- 
+- Offline-safe execution paths for repeatable 
