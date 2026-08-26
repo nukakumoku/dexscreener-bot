@@ -26,4 +26,5 @@ one view.
 - Standalone CLI executable with local configuration and clear exit codes.
 - Structured terminal output plus JSON report files for scripted workflows.
 - Offline-safe execution paths for repeatable local runs.
-- Consistent command flags across Windows, Linux and macOS 
+- Consistent command flags across Windows, Linux and macOS releases.
+- Deterministic input handling from 
