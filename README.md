@@ -27,4 +27,5 @@ one view.
 - Structured terminal output plus JSON report files for scripted workflows.
 - Offline-safe execution paths for repeatable local runs.
 - Consistent command flags across Windows, Linux and macOS releases.
-- Deterministic input handling from 
+- Deterministic input handling from files and command-line options.
+- 
