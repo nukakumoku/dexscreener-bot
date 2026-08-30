@@ -28,4 +28,4 @@ one view.
 - Offline-safe execution paths for repeatable local runs.
 - Consistent command flags across Windows, Linux and macOS releases.
 - Deterministic input handling from files and command-line options.
-- 
+- Compact logs that are easy to 
