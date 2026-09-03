@@ -30,3 +30,6 @@ one view.
 - Deterministic input handling from files and command-line options.
 - Compact logs that are easy to archive and compare between runs.
 
+## Getting Started
+
+Supports Windows, 
