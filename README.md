@@ -32,4 +32,4 @@ one view.
 
 ## Getting Started
 
-Supports Windows, 
+Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` 
