@@ -32,4 +32,4 @@ one view.
 
 ## Getting Started
 
-Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` 
+Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` to confirm the installation and 
