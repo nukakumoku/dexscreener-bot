@@ -32,4 +32,7 @@ one view.
 
 ## Getting Started
 
-Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` to confirm the installation and 
+Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` to confirm the installation and list the available
+commands.
+
+1. Unpack 
