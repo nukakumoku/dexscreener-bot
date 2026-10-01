@@ -35,4 +35,5 @@ one view.
 Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` to confirm the installation and list the available
 commands.
 
-1. Unpack the release archive for your 
+1. Unpack the release archive for your platform.
+2. Copy the example configuration 
