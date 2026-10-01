@@ -36,4 +36,4 @@ Supports Windows, macOS, and Linux. Run `dexscreener-bot --help` to confirm the 
 commands.
 
 1. Unpack the release archive for your platform.
-2. Copy the example configuration 
+2. Copy the example configuration and set local input and 
