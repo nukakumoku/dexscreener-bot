@@ -38,4 +38,4 @@ commands.
 1. Unpack the release archive for your platform.
 2. Copy the example configuration and set local input and output paths.
 3. Validate the configuration before starting a run.
-4. 
+4. Execute the workflow and review the 
