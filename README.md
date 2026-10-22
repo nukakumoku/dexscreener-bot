@@ -39,4 +39,6 @@ commands.
 2. Copy the example configuration and set local input and output paths.
 3. Validate the configuration before starting a run.
 4. Execute the workflow and review the generated report.
-5. Keep configuration and result files together for 
+5. Keep configuration and result files together for repeatable runs.
+
+See [docs/quickstart.md](docs/quickstart.md) for a 
