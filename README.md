@@ -41,4 +41,7 @@ commands.
 4. Execute the workflow and review the generated report.
 5. Keep configuration and result files together for repeatable runs.
 
-See [docs/quickstart.md](docs/quickstart.md) for a 
+See [docs/quickstart.md](docs/quickstart.md) for a compact setup walkthrough.
+
+## Screenshots
+
