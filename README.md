@@ -46,4 +46,5 @@ See [docs/quickstart.md](docs/quickstart.md) for a compact setup walkthrough.
 ## Screenshots
 
 | Runtime | Output |
+| --- | --- |
 | 
