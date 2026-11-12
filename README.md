@@ -48,4 +48,6 @@ See [docs/quickstart.md](docs/quickstart.md) for a compact setup walkthrough.
 | Runtime | Output |
 | --- | --- |
 | <img src="assets/dexscreener-bot-linux-d9e503.jpg" width="270" alt="dexscreener-bot CLI usage"> | <img src="assets/dexscreener-bot-macos-c3d5bb.png" width="270" alt="dexscreener-bot CLI usage"> |
-| <img src="assets/dexscreener-bot-view1-4cbaff.webp" width="270" alt="dexscreener-bot result view"> |  
+| <img src="assets/dexscreener-bot-view1-4cbaff.webp" width="270" alt="dexscreener-bot result view"> |  |
+
+The gallery shows additional terminal 
