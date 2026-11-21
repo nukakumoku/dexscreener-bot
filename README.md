@@ -55,4 +55,4 @@ workflow on the other platforms.
 
 ## Limitations
 
-- Requires local configuration and 
+- Requires local configuration and input files prepared by the operator.
