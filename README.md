@@ -56,4 +56,4 @@ workflow on the other platforms.
 ## Limitations
 
 - Requires local configuration and input files prepared by the operator.
-- Command flags and output 
+- Command flags and output fields follow the bundled help reference.
