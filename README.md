@@ -58,4 +58,4 @@ workflow on the other platforms.
 - Requires local configuration and input files prepared by the operator.
 - Command flags and output fields follow the bundled help reference.
 - API-backed features depend on reachable endpoints and valid credentials.
-- 
+- Review outputs before consuming files 
